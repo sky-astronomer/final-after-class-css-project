@@ -1,0 +1,13 @@
+body{
+    background-color: darkturquoise;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+img{
+    border-radius: 20px;
+}
+footer{
+    color: aqua;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
